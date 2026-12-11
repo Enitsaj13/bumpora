@@ -36,7 +36,7 @@ For optional WebKit checks, install it with `npx playwright install webkit`, the
 - Per-item future-sharing marks on appointments, journal entries and questions. Partner tasks can be managed locally. Health logs and documents have no sharing controls and remain private.
 - Encrypted backup export/import, including attachments: AES-256-GCM, PBKDF2-SHA256 with 310,000 iterations, random 128-bit salt and 96-bit IV. Validates decrypted data before asking to replace device records; restores records and files in an IndexedDB transaction. Minimum export password 10 characters; passwords are never stored. Restore limit 100 MB.
 - Storage estimate, persistent-storage request, backup prompt, explicit deletion confirmation, locally bundled fonts and install icons.
-- Production service worker caches the app, illustration, fonts and the weekly text. Offline state and available-update notices. Cloudflare Pages routing and security headers included.
+- Production service worker caches the app, illustration, fonts and the weekly text. When online, the app checks for updates when opened or brought to the foreground and applies them automatically between edits. Cloudflare Pages routing and security headers included.
 
 ## Important release boundaries
 

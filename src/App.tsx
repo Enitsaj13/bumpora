@@ -28,12 +28,11 @@ import {
   Sparkles,
   Leaf,
   CloudOff,
-  Download,
   X,
   Plus,
   ShieldCheck,
 } from "lucide-react";
-import { useRegisterSW } from "virtual:pwa-register/react";
+import { useAppUpdates } from "./lib/app-updates";
 import { useApp } from "./lib/store";
 import { dateKey, pregnancyAge } from "./lib/pregnancy";
 import { weeks } from "./lib/content";
@@ -553,15 +552,7 @@ export default function App() {
   const main = useRef<HTMLElement>(null);
   const [compactBar, setCompactBar] = useState(false);
   const hasProfile = Boolean(data.profile);
-  const {
-    needRefresh: [needRefresh, setNeedRefresh],
-    offlineReady: [offlineReady],
-    updateServiceWorker,
-  } = useRegisterSW({
-    onRegisterError(error) {
-      console.warn("Offline setup unavailable", error);
-    },
-  });
+  const offlineReady = useAppUpdates();
   useEffect(() => {
     void hydrate();
     const on = () => setOnline(true),
@@ -736,20 +727,6 @@ export default function App() {
           {error && (
             <div className="status-banner error" role="alert">
               {error}
-            </div>
-          )}
-          {needRefresh && (
-            <div className="status-banner">
-              <Download size={16} />A new version is ready.
-              <button onClick={() => updateServiceWorker(true)}>
-                Update app
-              </button>
-              <button
-                aria-label="Dismiss update"
-                onClick={() => setNeedRefresh(false)}
-              >
-                <X size={14} />
-              </button>
             </div>
           )}
           <Routes>

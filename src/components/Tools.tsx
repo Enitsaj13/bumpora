@@ -1024,6 +1024,7 @@ export function Journey() {
     [files, setFiles] = useState<Attachment[]>([]),
     [error, setError] = useState(""),
     [tab, setTab] = useState("Memories");
+  const [uploading, setUploading] = useState(false);
   useEffect(() => {
     db.attachments
       .orderBy("date")
@@ -1033,7 +1034,9 @@ export function Journey() {
       .catch(() => setError("Could not open your files."));
   }, []);
   async function upload(selected: FileList | null) {
-    if (!selected) return;
+    if (!selected?.length || uploading) return;
+    setUploading(true);
+    useApp.setState(({ pending }) => ({ pending: pending + 1 }));
     setError("");
     try {
       for (const file of Array.from(selected)) {
@@ -1061,6 +1064,9 @@ export function Journey() {
       setFiles(await db.attachments.orderBy("date").reverse().toArray());
     } catch (err) {
       setError((err as Error).message);
+    } finally {
+      setUploading(false);
+      useApp.setState(({ pending }) => ({ pending: pending - 1 }));
     }
   }
   return (
@@ -1143,7 +1149,10 @@ export function Journey() {
           )}
         </div>
       ) : (
-        <section className="card journey-files">
+        <section
+          className="card journey-files"
+          aria-busy={uploading || undefined}
+        >
           <div className="section-heading">
             <div>
               <h2>Photos & documents</h2>
@@ -1156,6 +1165,7 @@ export function Journey() {
               <ImagePlus size={16} /> Add files
               <input
                 type="file"
+                disabled={uploading}
                 multiple
                 accept="image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf"
                 onChange={(e) => {
@@ -1181,11 +1191,20 @@ export function Journey() {
                   key={file.id}
                   file={file}
                   onDelete={async () => {
+                    useApp.setState(({ pending }) => ({
+                      pending: pending + 1,
+                    }));
                     try {
                       await db.attachments.delete(file.id);
-                      setFiles(files.filter((x) => x.id !== file.id));
+                      setFiles((current) =>
+                        current.filter((x) => x.id !== file.id),
+                      );
                     } catch {
                       setError("Could not delete that file.");
+                    } finally {
+                      useApp.setState(({ pending }) => ({
+                        pending: pending - 1,
+                      }));
                     }
                   }}
                 />
