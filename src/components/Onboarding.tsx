@@ -172,7 +172,7 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
           <>
             <h3>A little more personal.</h3>
             <p className="muted">
-              Just the details that help this space feel like yours.
+              Your preferred name appears in the greeting on your home screen.
             </p>
             <label>
               Your preferred name <span className="optional">optional</span>

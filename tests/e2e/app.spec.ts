@@ -96,7 +96,13 @@ test("onboards, persists pregnancy, explores weeks, and renders without overflow
 }, info) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
+  const morning = new Date();
+  morning.setHours(8, 0, 0, 0);
+  await page.clock.setFixedTime(morning);
   await setup(page, { browsePreview: true });
+  await expect(
+    page.getByRole("heading", { name: "Good morning, Mia", exact: true }),
+  ).toBeVisible();
   await expect(page.getByText("Your week 11, narrated")).toBeVisible();
   await expect(page.locator("video")).toHaveAttribute(
     "src",
@@ -119,11 +125,19 @@ test("onboards, persists pregnancy, explores weeks, and renders without overflow
   await expect(
     page.getByLabel("All changes saved", { exact: true }),
   ).toBeVisible();
-  await page.reload();
-  await expect(page.getByText("+ 2 days")).toBeVisible();
-  await expect(
-    page.getByText(/Good (morning|afternoon|evening), Mia/),
-  ).toBeVisible();
+  for (const [hour, greeting] of [
+    [12, "Good afternoon"],
+    [18, "Good evening"],
+  ] as const) {
+    const time = new Date(morning);
+    time.setHours(hour);
+    await page.clock.setFixedTime(time);
+    await page.reload();
+    await expect(
+      page.getByRole("heading", { name: `${greeting}, Mia`, exact: true }),
+    ).toBeVisible();
+    await expect(page.getByText("+ 2 days")).toBeVisible();
+  }
   await page
     .getByRole("button", { name: "Explore in 3D", exact: true })
     .click();

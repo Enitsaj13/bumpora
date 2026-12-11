@@ -358,6 +358,7 @@ input[type="checkbox"] {
   color: var(--accent);
   margin: 0;
   font-size: 13px;
+  flex-shrink: 0;
 }
 .preview-banner {
   background: var(--accent-subtle);
@@ -1469,8 +1470,12 @@ input[type="checkbox"] {
   .two-columns {
     gap: 12px;
   }
+  .today-intro.page-intro {
+    flex-direction: column;
+    gap: 2px;
+  }
   .today-date {
-    padding-top: 9px;
+    padding: 0;
     font-weight: 550;
   }
   .today-date svg {

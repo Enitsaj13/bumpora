@@ -137,21 +137,20 @@ function Today({
       : clock.getHours() < 18
         ? "Good afternoon"
         : "Good evening";
+  const name = data.profile?.name.trim();
+  const homeTitle = data.profile
+    ? `${greeting}${name ? `, ${name}` : ""}`
+    : "Today";
   const nickname = data.profile?.nickname || "Your little one";
   return (
     <>
       <div className="today-intro page-intro">
         <div>
-          <h1>Today</h1>
-          {data.profile?.name && (
-            <p>
-              {greeting}, {data.profile.name}
-            </p>
-          )}
+          <h1>{homeTitle}</h1>
         </div>
         <div className="today-date">
           <CalendarDays size={16} />
-          <span>{format(clock, "EEEE, MMMM d")}</span>
+          <time dateTime={dateKey(clock)}>{format(clock, "EEEE, MMMM d")}</time>
         </div>
       </div>
       {!data.profile && (
