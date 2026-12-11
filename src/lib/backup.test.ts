@@ -53,7 +53,10 @@ describe("Encrypted backups", () => {
       readBackup(new File([saved], "backup.json"), "wrong password"),
     ).rejects.toThrow("Could not unlock");
     const envelope = JSON.parse(await saved.text());
-    envelope.ciphertext = "A" + envelope.ciphertext.slice(1);
+    const ciphertext = atob(envelope.ciphertext);
+    envelope.ciphertext = btoa(
+      String.fromCharCode(ciphertext.charCodeAt(0) ^ 1) + ciphertext.slice(1),
+    );
     await expect(
       readBackup(
         new File([JSON.stringify(envelope)], "backup.json"),
