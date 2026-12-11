@@ -65,7 +65,7 @@ Load approved GLBs via `useGLTF`, compress with Meshopt/Draco as appropriate, an
 
 ## Other assets
 
-App icons and fruit graphics are original SVG/CSS. Lucide icons use the ISC licence. DM Sans and Lora are locally bundled via Fontsource under the SIL Open Font License; see package licences in node_modules/@fontsource-variable/. Dependency licences remain with their packages.
+App icons and fruit graphics are original SVG/CSS. Lucide icons use the ISC licence. DM Sans and Fraunces are locally bundled via Fontsource under the SIL Open Font License; see package licences in node_modules/@fontsource-variable/. Dependency licences remain with their packages.
 
 ## Sprout artwork
 

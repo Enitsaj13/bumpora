@@ -7,11 +7,11 @@
     format("woff2");
 }
 @font-face {
-  font-family: "Lora Variable";
+  font-family: "Fraunces Variable";
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 100 900;
   font-display: swap;
-  src: url("@fontsource-variable/lora/files/lora-latin-wght-normal.woff2")
+  src: url("@fontsource-variable/fraunces/files/fraunces-latin-soft-normal.woff2")
     format("woff2");
 }
 :root {
@@ -38,7 +38,7 @@
   --accent-outline: #9b8098;
   --surface: #fffcf8;
   --peach: #f4e5da;
-  --serif: "Lora Variable", Georgia, serif;
+  --serif: "Fraunces Variable", Georgia, serif;
 }
 * {
   box-sizing: border-box;
