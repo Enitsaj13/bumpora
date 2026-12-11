@@ -1,0 +1,245 @@
+[
+  {
+    "week": 3,
+    "stage": "cells",
+    "title": "The first cells",
+    "description": "After fertilization, the first cell can begin dividing as it travels toward the uterus."
+  },
+  {
+    "week": 4,
+    "stage": "implantation",
+    "title": "Implantation begins",
+    "description": "A small cluster of cells can settle into the lining of the uterus."
+  },
+  {
+    "week": 5,
+    "stage": "layers",
+    "title": "Three early layers",
+    "description": "Layers of cells form the foundations for different parts of the body."
+  },
+  {
+    "week": 6,
+    "stage": "early-embryo",
+    "title": "An early curve",
+    "description": "The embryo develops a curved shape. The structure that will become the brain and spinal cord is closing."
+  },
+  {
+    "week": 7,
+    "stage": "early-embryo",
+    "title": "Head and limb buds",
+    "description": "The head is growing quickly, and small limb buds are developing."
+  },
+  {
+    "week": 8,
+    "stage": "late-embryo",
+    "title": "Early fingers and face",
+    "description": "Fingers begin to form while the face and outer ears take shape."
+  },
+  {
+    "week": 9,
+    "stage": "late-embryo",
+    "title": "Toes take shape",
+    "description": "Elbows and toes are becoming visible and eyelids are developing."
+  },
+  {
+    "week": 10,
+    "stage": "late-embryo",
+    "title": "Bending at the elbows",
+    "description": "The arms can bend at the elbows. Fingers and toes continue to separate and lengthen."
+  },
+  {
+    "week": 11,
+    "revision": 2,
+    "stage": "early-fetus",
+    "title": "Small changes in the face",
+    "description": "The face is broad, the eyelids are closed, and the first tooth buds are forming."
+  },
+  {
+    "week": 12,
+    "revision": 2,
+    "stage": "early-fetus",
+    "title": "Tiny fingernails",
+    "description": "Fingernails begin to form, and the profile of the face becomes more defined."
+  },
+  {
+    "week": 13,
+    "revision": 2,
+    "stage": "early-fetus",
+    "title": "The skeleton takes shape",
+    "description": "Some bones start firming up, including those in the skull, arms and legs."
+  },
+  {
+    "week": 14,
+    "stage": "early-fetus",
+    "title": "A clearer neck",
+    "description": "The neck becomes more distinct as the head and body change in proportion."
+  },
+  {
+    "week": 15,
+    "stage": "early-fetus",
+    "title": "Bones keep developing",
+    "description": "The skeleton continues to develop, and a pattern of scalp hair begins to form."
+  },
+  {
+    "week": 16,
+    "stage": "early-fetus",
+    "title": "More coordinated movement",
+    "description": "The head is more upright and the limbs start to move in more coordinated ways."
+  },
+  {
+    "week": 17,
+    "stage": "early-fetus",
+    "title": "Tiny toenails begin",
+    "description": "Toenails begin developing as the baby becomes more active."
+  },
+  {
+    "week": 18,
+    "stage": "mid-fetus",
+    "title": "Hearing begins",
+    "description": "The ears are more distinct, and the baby may begin to hear sounds."
+  },
+  {
+    "week": 19,
+    "stage": "mid-fetus",
+    "title": "A layer of protection",
+    "description": "Vernix, a natural coating, starts forming on the surface of the skin."
+  },
+  {
+    "week": 20,
+    "stage": "mid-fetus",
+    "title": "The halfway point",
+    "description": "The baby moves and has periods of sleep and activity. Some people begin to notice movement around this time."
+  },
+  {
+    "week": 21,
+    "stage": "mid-fetus",
+    "title": "The sucking reflex",
+    "description": "The sucking reflex is developing, and the baby may suck a thumb."
+  },
+  {
+    "week": 22,
+    "stage": "mid-fetus",
+    "title": "Hair and eyebrows",
+    "description": "Scalp hair and eyebrows are becoming more visible."
+  },
+  {
+    "week": 23,
+    "stage": "mid-fetus",
+    "title": "Patterns on hands and feet",
+    "description": "Fine ridges on the palms and soles lay the groundwork for fingerprints and footprints."
+  },
+  {
+    "week": 24,
+    "stage": "mid-fetus",
+    "title": "Thin, wrinkled skin",
+    "description": "The skin is still thin and wrinkled at this stage of growth."
+  },
+  {
+    "week": 25,
+    "stage": "mid-fetus",
+    "title": "Responding to sound",
+    "description": "The baby may respond to familiar sounds with movement."
+  },
+  {
+    "week": 26,
+    "stage": "mid-fetus",
+    "title": "Eyelashes and brows",
+    "description": "Eyelashes and eyebrows have developed as the eyes continue to mature."
+  },
+  {
+    "week": 27,
+    "stage": "mid-fetus",
+    "title": "Nerves keep maturing",
+    "description": "The nervous system continues to develop, and more fat is building under the skin."
+  },
+  {
+    "week": 28,
+    "stage": "late-fetus",
+    "title": "Eyes begin to open",
+    "description": "The eyelids can begin to open as the nervous system continues developing."
+  },
+  {
+    "week": 29,
+    "stage": "late-fetus",
+    "title": "Kicks and stretches",
+    "description": "The baby can stretch, kick and make grasping movements."
+  },
+  {
+    "week": 30,
+    "stage": "late-fetus",
+    "title": "Growing hair",
+    "description": "Hair may be more visible, and bone marrow is making red blood cells."
+  },
+  {
+    "week": 31,
+    "stage": "late-fetus",
+    "title": "A period of weight gain",
+    "description": "Many major body structures are already in place. The baby continues growing and gaining weight."
+  },
+  {
+    "week": 32,
+    "stage": "late-fetus",
+    "title": "Soft hair starts to fade",
+    "description": "The fine body hair called lanugo can start to fall away."
+  },
+  {
+    "week": 33,
+    "stage": "late-fetus",
+    "title": "Responding to light",
+    "description": "The pupils can change size in response to light while the bones continue to harden."
+  },
+  {
+    "week": 34,
+    "stage": "late-fetus",
+    "title": "Nails reach the fingertips",
+    "description": "The fingernails can reach the ends of the fingers around this week."
+  },
+  {
+    "week": 35,
+    "stage": "late-fetus",
+    "title": "Less space to stretch",
+    "description": "The baby fills more of the space around them. Rolls and stretches can still be felt."
+  },
+  {
+    "week": 36,
+    "stage": "near-term",
+    "title": "Getting into position",
+    "description": "Many babies are head down by now. The illustration shows one possible position."
+  },
+  {
+    "week": 37,
+    "stage": "near-term",
+    "title": "Early term",
+    "description": "The baby is considered early term. The head may start settling lower in the pelvis."
+  },
+  {
+    "week": 38,
+    "stage": "near-term",
+    "title": "Finishing touches",
+    "description": "Toenails can reach the ends of the toes, and much of the fine body hair has gone."
+  },
+  {
+    "week": 39,
+    "stage": "near-term",
+    "title": "Full term",
+    "description": "The baby is considered full term. Fat continues to build and helps with warmth after birth."
+  },
+  {
+    "week": 40,
+    "stage": "near-term",
+    "title": "The estimated due week",
+    "description": "The due date is an estimate. The timing of birth and a baby’s size both vary."
+  },
+  {
+    "week": 41,
+    "stage": "near-term",
+    "title": "Late term",
+    "description": "Week 41 is called late term. Your maternity team can explain their plan for the coming days."
+  },
+  {
+    "week": 42,
+    "stage": "near-term",
+    "title": "Postterm",
+    "description": "Pregnancy is called postterm from week 42. Ask your maternity team about your care plan."
+  }
+]
